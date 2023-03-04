@@ -24,4 +24,16 @@
 * **hardware**: Вадим Акимов (LVD), Чунин Роман (CHRV), Дмитриев Дмитрий (DDP);
 * **software**: Вячеслав Савенков (Savelij).
 
+**Документация**
 
+* Принципиальная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_sch_revc.pdf).
+
+* Монтажная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_mon_revc.pdf).
+
+* Cписок деталей (revision C) [здесь](http://nedopc.com/zxevo/zxevo_bom_revc.pdf).
+
+* Руководство пользователя (revision C) [здесь](http://nedopc.com/zxevo/zxevo_user_manual_revc.pdf).
+
+* Руководство по сборке платы (revision C) [здесь](http://nedopc.com/zxevo/zxevo_solder_revc.pdf).
+
+* Документация для производства (revision C) [здесь](http://nedopc.com/zxevo/zxevo_revc.zip) [PCAD2002] (использование в коммерческих целях только по договоренности с представителями [NedoPC](http://nedopc.com/aboutus.php)).
