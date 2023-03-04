@@ -26,7 +26,7 @@
 
 **Документация**
 
-* Принципиальная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_sch_revc.pdf).
+* [Принципиальная схема (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_sch_revc.pdf).
 
 * Монтажная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_mon_revc.pdf).
 
