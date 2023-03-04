@@ -32,7 +32,7 @@
 
 * Cписок деталей (revision C) [здесь](http://nedopc.com/zxevo/zxevo_bom_revc.pdf).
 
-* Руководство пользователя (revision C) [здесь](http://nedopc.com/zxevo/zxevo_user_manual_revc.pdf).
+* [Руководство пользователя (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_user_manual.pdf).
 
 * Руководство по сборке платы (revision C) [здесь](http://nedopc.com/zxevo/zxevo_solder_revc.pdf).
 
