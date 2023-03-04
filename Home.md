@@ -26,14 +26,14 @@
 
 **Документация**
 
-* [Принципиальная схема (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_sch_revc.pdf).
+* [Принципиальная схема (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_sch_revc.pdf)
 
-* Монтажная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_mon_revc.pdf).
+* Монтажная схема (revision C) [здесь](http://nedopc.com/zxevo/zxevo_mon_revc.pdf)
 
-* Cписок деталей (revision C) [здесь](http://nedopc.com/zxevo/zxevo_bom_revc.pdf).
+* Cписок деталей (revision C) [здесь](http://nedopc.com/zxevo/zxevo_bom_revc.pdf)
 
-* [Руководство пользователя (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_user_manual.pdf).
+* [Руководство пользователя (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_user_manual.pdf)
 
-* Руководство по сборке платы (revision C) [здесь](http://nedopc.com/zxevo/zxevo_solder_revc.pdf).
+* Руководство по сборке платы (revision C) [здесь](http://nedopc.com/zxevo/zxevo_solder_revc.pdf)
 
-* Документация для производства (revision C) [здесь](http://nedopc.com/zxevo/zxevo_revc.zip) [PCAD2002] (использование в коммерческих целях только по договоренности с представителями [NedoPC](http://nedopc.com/aboutus.php)).
+* Документация для производства (revision C) [здесь](http://nedopc.com/zxevo/zxevo_revc.zip) [PCAD2002] (использование в коммерческих целях только по договоренности с представителями [NedoPC](http://nedopc.com/aboutus.php))
