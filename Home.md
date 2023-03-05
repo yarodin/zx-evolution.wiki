@@ -43,3 +43,5 @@
 * [SVN репозиторий PentEvo](http://svn.zxevo.ru/listing.php?repname=pentevo)
 
 * [Telegram канал ZX Evolution](https://t.me/zxevo)
+
+* [Приобретение собранных плат и конструкторов ZX Evolution и сопутствующих товаров](http://tetroid.nedopc.com/)
