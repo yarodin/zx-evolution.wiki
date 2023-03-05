@@ -35,5 +35,3 @@
 * [Руководство пользователя (revision C)](http://svn.zxevo.ru/filedetails.php?repname=pentevo&path=%2Fdocs%2FrevC%2Fzxevo_user_manual.pdf)
 
 * [Руководство по сборке платы (revision C)](http://nedopc.com/zxevo/zxevo_solder_revc.pdf)
-
-* Документация для производства (revision C) [здесь](http://nedopc.com/zxevo/zxevo_revc.zip) [PCAD2002] (использование в коммерческих целях только по договоренности с представителями [NedoPC](http://nedopc.com/aboutus.php))
