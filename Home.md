@@ -37,3 +37,7 @@
 * [Руководство по сборке платы (revision C)](http://nedopc.com/zxevo/zxevo_solder_revc.pdf)
 
 **Ссылки**
+
+* [Официальный сайт ZX Evolution](http://nedopc.com/zxevo/zxevo.php)
+
+* [SVN репозиторий PentEvo](http://svn.zxevo.ru/listing.php?repname=pentevo)
