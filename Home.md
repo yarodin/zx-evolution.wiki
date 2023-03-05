@@ -41,3 +41,5 @@
 * [Официальный сайт ZX Evolution](http://nedopc.com/zxevo/zxevo.php)
 
 * [SVN репозиторий PentEvo](http://svn.zxevo.ru/listing.php?repname=pentevo)
+
+* [Telegram канал ZX Evolution](https://t.me/zxevo)
