@@ -18,5 +18,5 @@
   * [Видео](https://github.com/yarodin/zx-evolution/wiki/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE)
   * [Сеть](https://github.com/yarodin/zx-evolution/wiki/%D0%A1%D0%B5%D1%82%D1%8C)
 * Разное
-  * [Ссылки](https://github.com/yarodin/zx-evolution/wiki/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
   * [FAQ](https://github.com/yarodin/zx-evolution/wiki/FAQ)
+  * [Ссылки](https://github.com/yarodin/zx-evolution/wiki/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
