@@ -2,7 +2,7 @@
 
 **ZX Evolution (ZX Evo / Pent Evo)** — компьютер-конструктор, являющийся развитием Spectrum-совместимых компьютеров, но собранный на современной элементной базе и под современную периферию.
 
-[![ZX Evolution rev.C4](images/zx-evo-800x800.webp)](images/zx-evo-1568x1568.webp)
+[![ZX Evolution rev.C4](images/zx-evo-mainboard-small.webp)](images/zx-evo-mainboard-full.webp)
 
 **Спецификации**
 
